@@ -1,0 +1,66 @@
+
+#main{
+    margin-top: 40px;
+   
+}
+#mainimg img{
+    margin-left: 80px;
+    width: 400px;
+    height: 400px;
+}
+#maintext img{
+    width: 70%;
+    
+}
+#maintext p{
+    font-size: medium;
+    font-weight: 500;
+}
+#second{
+    display: flex;
+    justify-content: center;
+}
+#second p{
+    display: flex;
+    justify-content: center;
+}
+#third{
+    height: 600px;
+}
+#third img{
+    width: 800px;
+    display: flex;
+    justify-content: center;
+   
+    
+}
+#center{
+    /* margin-top: 120px; */
+    /* margin-left: 370px; */
+     height: 400px;
+    width: 350px;
+    display: flex;
+    justify-content: center;
+    
+  
+}
+#center img{
+    /* margin-top: 120px; */
+    margin-top: 80px;
+     margin-right: 560px;
+     height: 300px;
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    
+  
+}
+#thirdsection{
+    margin-left: 140px;
+}
+#partcircle img{
+    margin-top: 190px;
+    margin-left: 230px;
+    width: 190px;
+    height: 130px;
+}
